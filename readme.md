@@ -64,7 +64,8 @@ A modern Content Management System (CMS) built with **Next.js**, designed to hel
 
 **Repository**
 
-👉 https://github.com/singhbhoopendra9331/nextecom
+- [Github-source code](https://github.com/singhbhoopendra9331/nextecom)
+- [Live link](https://nextcom.zoro-dev.com)
 
 ---
 
