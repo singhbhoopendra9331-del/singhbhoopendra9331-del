@@ -67,6 +67,40 @@ A modern Content Management System (CMS) built with **Next.js**, designed to hel
 - [Github-source code](https://github.com/singhbhoopendra9331/nextecom)
 - [Live link](https://nextcom.zoro-dev.com)
 
+### QuickNotes – Markdown Note-Taking Workspace
+
+  A modern full-stack Markdown note-taking application built with React and Laravel, designed for fast thought capture, rich document editing, nested
+  folder organization, and seamless multi-format exports.
+
+  ### ✨ Features
+
+  📝 Real-Time Markdown Editor with Rich Toolbar
+  ⚡ Instant Global Search & Command Palette (Ctrl+K / ⌘K)
+  📁 Nested Subfolders & Hierarchical Organization
+  📄 Multi-Format Note Export (PDF, DOCX, HTML, MDX, TXT, MD)
+  🔗 Inter-Note Linking & Bidirectional Backlinks
+  🔐 Authentication with Laravel Sanctum & Google OAuth
+  📱 Progressive Web App (PWA) & Offline Connectivity Monitor
+  🎨 Custom Note Color Accents & Dark/Light Theme Support
+  🚀 Server-Side Pagination & High-Performance Architecture
+
+  ### Tech Stack
+
+  React 19
+  TypeScript
+  Vite
+  Tailwind CSS
+  shadcn/ui & Radix UI
+  TanStack Query
+  Laravel 12 (PHP 8.4)
+  PostgreSQL
+  Laravel Sanctum
+
+  ### Repository
+
+  • Github-source code: https://github.com/heera9332/quick-notes
+  • Live link: https://quick-notes.zoro-dev.com
+  
 ---
 
 ## 🌐 Connect With Me
